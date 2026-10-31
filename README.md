@@ -28,13 +28,15 @@ The archive is intended for IT professionals, system administrators, developers,
 <a id="verification"></a>
 ## Integrity verification
 
-**SHA-256:** see `SHA256SUMS.txt` for the published release asset.
+**SHA-256:** `E1E75DE5CDB12116B0A4ECA83725DC7C7A1645266196025CBE5CA6C167161AED`
+
+**Archive size:** `374,742,194 bytes`
 
 ```powershell
 Get-FileHash .\sysinternals-suite-2026.10-original.zip -Algorithm SHA256
 ```
 
-The calculated value must match the SHA-256 value above. The release asset is $size bytes.
+The calculated value must match the SHA-256 value above. The checksum is also recorded in [`SHA256SUMS.txt`](./SHA256SUMS.txt).
 
 ## Installation
 
