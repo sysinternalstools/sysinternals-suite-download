@@ -60,5 +60,4 @@ Use the utilities only for administration, troubleshooting, and security work on
 ## Source and licensing
 
 - Official documentation: https://learn.microsoft.com/en-us/sysinternals/
-- Vendor source: https://download.sysinternals.com/files/SysinternalsSuite.zip
-- The package is provided as an unmodified vendor archive; this repository is not a Microsoft distribution.
+- The package is provided as an unmodified vendor archive in the GitHub Release above; this repository is not a Microsoft distribution.
